@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment
+.env
+venv/
+.venv/
+
+# Data files
+*.csv
+*.xlsx
+
+# Credentials
+*.json
+
+# OS
+.DS_Store
