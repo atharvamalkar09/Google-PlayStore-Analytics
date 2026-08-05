@@ -139,12 +139,3 @@ Due to size and repository management practices, raw CSV files are not included.
 Looker Studio Dashboard:
 
 https://datastudio.google.com/reporting/2e514814-c2da-441e-a209-86c31150bd06
-
----
-
-# 🚀 How to Run Locally
-
-Clone the repository:
-
-```bash
-git clone https://github.com/<username>/Google-PlayStore-Analytics.git
